@@ -1,0 +1,64 @@
+#include <stdio.h>
+
+int main() {
+    
+    // Variáveis da Carta 1
+    char nome1[50];
+    int ataque1, defesa1, velocidade1;
+    int total1;
+    
+    // Variáveis da Carta 2
+    char nome2[50];
+    int ataque2, defesa2, velocidade2;
+    int total2;
+
+    // Entrada de dados - Carta 1
+    printf("=== Cadastro da Carta 1 ===\n");
+    printf("Nome da carta: ");
+    scanf(" %[^\n]", nome1);
+
+    printf("Ataque: ");
+    scanf("%d", &ataque1);
+
+    printf("Defesa: ");
+    scanf("%d", &defesa1);
+
+    printf("Velocidade: ");
+    scanf("%d", &velocidade1);
+
+    // Entrada de dados - Carta 2
+    printf("\n=== Cadastro da Carta 2 ===\n");
+    printf("Nome da carta: ");
+    scanf(" %[^\n]", nome2);
+
+    printf("Ataque: ");
+    scanf("%d", &ataque2);
+
+    printf("Defesa: ");
+    scanf("%d", &defesa2);
+
+    printf("Velocidade: ");
+    scanf("%d", &velocidade2);
+
+    // Operadores aritméticos
+    total1 = ataque1 + defesa1 + velocidade1;
+    total2 = ataque2 + defesa2 + velocidade2;
+
+    // Saída formatada
+    printf("\n=== RESULTADO ===\n");
+    printf("%s - Pontuacao Total: %d\n", nome1, total1);
+    printf("%s - Pontuacao Total: %d\n", nome2, total2);
+
+    // Operadores relacionais e condicionais
+    if (total1 > total2) {
+        printf("\nVencedor: %s\n", nome1);
+    }
+    else if (total2 > total1) {
+        printf("\nVencedor: %s\n", nome2);
+    }
+    else {
+        printf("\nEmpate!\n");
+    }
+
+    return 0;
+}
